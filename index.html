@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My E-Commerce Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🛍 My E-Commerce Store</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#products">Products</a>
+            <a href="#offers">Offers</a>
+            <a href="#contact">Contact</a>
+            <button id="theme-toggle">🌙 Dark Mode</button>
+        </nav>
+    </header>
+    <div id="cart-popup" class="popup">
+        <p>✅ Item added to cart!</p>
+        <button id="close-popup">OK</button>
+    </div>
+
+    <section class="banner">
+        <h2>Welcome to My Store</h2>
+        <p>Your one-stop shop for the best deals</p>
+        <a href="#products" class="cta-btn">Shop Now</a>
+    </section>
+    <section class="search-section">
+        <input type="text" id="search-box" placeholder="Search products...">
+    </section>
+    <section id="products" class="products">
+        <div class="product-card">
+            <a href="https://www.nike.com/t/air-max-270-mens-shoes-KkLcGR" target="_blank">
+                <img src="https://static.nike.com/a/images/t_prod_ss/w_960,c_limit,f_auto/air-max-270-shoes-1.jpg" alt="Nike Air Max 270">
+            </a>
+            <h2>Nike Air Max 270</h2>
+            <p>$149.99</p>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <a href="https://www.apple.com/shop/buy-watch/apple-watch" target="_blank">
+                <img src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/s10-case-unselect-gallery-1-202503?wid=5120&hei=3280&fmt=p-jpg&qlt=80&.v=T1poMzZuRzBxQ1RzQmhMUHprUE5LZHlVRllKam5abHNZRGludXlMbytKNjZqY1lkK0tzZFpEVlpBSXpHb1VXNVBPMVJocHRGWWdEaGFBbE5iRklMb1hPYW04cW1YR2l1R0RzLzYxenhFZTlwZDRjSG44dlRjQnB4RFJ4d3IvN0o" alt="Apple Watch">
+            </a>
+            <h2>Apple Watch</h2>
+            <p>$399.99</p>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <a href="https://www.sony.com/electronics/headband-headphones/wh-1000xm5" target="_blank">
+                <img src="https://d1ncau8tqf99kp.cloudfront.net/converted/103364_original_local_1200x1050_v3_converted.webp" alt="Sony WH-1000XM5">
+            </a>
+            <h2>Sony WH-1000XM5</h2>
+            <p>$349.99</p>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+    </section>
+
+    <section id="offers" class="offers">
+        <h2>🔥 Special Offers</h2>
+        <div class="offer-card">
+            <h3>Buy 1 Get 1 Free - Nike T-Shirts</h3>
+            <p>Valid until August 31</p>
+        </div>
+        <div class="offer-card">
+            <h3>20% Off Apple Accessories</h3>
+            <p>Use code: APPLE20</p>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <p>📧 Email: support@mystore.com | 📞 +91 98765 43210</p>
+        <p>Follow us:
+            <a href="#">Instagram</a> |
+            <a href="#">Facebook</a> |
+            <a href="#">Twitter</a>
+        </p>
+        <p>© 2025 My Store. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
